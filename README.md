@@ -1,4 +1,3 @@
-<!-- fallback_BlockNFTHub_20261219221236_58253 -->
 
 # BlockNFTHub
 
